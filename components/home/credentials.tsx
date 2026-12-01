@@ -8,7 +8,7 @@ export function Credentials() {
     <Section id="credentials">
       <SectionHeading eyebrow="06 · CREDENTIALS" title="Badges, certifications, and learning" />
 
-      <ul className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
+      <ul className="grid grid-cols-2 gap-4 md:grid-cols-4">
         {badges.map((badge) => (
           <li
             key={badge.title}

@@ -14,6 +14,18 @@ export interface Credential {
 
 export const badges: Badge[] = [
   {
+    title: "Azure AI Fundamentals",
+    issuer: "AI-900 · Microsoft Certified",
+    src: "/images/badges/azure-ai-fundamentals-badge.svg",
+    alt: "Microsoft Certified Fundamentals badge",
+  },
+  {
+    title: "Microsoft Certified Professional",
+    issuer: "MCP certification",
+    src: "/images/badges/microsoft-certified-professional-badge.svg",
+    alt: "Microsoft Certification badge",
+  },
+  {
     title: "Copilot Agent Maker",
     issuer: "Microsoft Digital",
     src: "/images/badges/copilot-agent-maker-badge.png",
@@ -52,7 +64,6 @@ export const badges: Badge[] = [
 ];
 
 export const credentials: Credential[] = [
-  { title: "AI-900", detail: "Microsoft Learn · Artificial Intelligence" },
   { title: "AZ-305", detail: "In progress · Azure solutions architecture", highlight: true },
   { title: "B.S. Computer Science", detail: "Winston-Salem State University" },
 ];
