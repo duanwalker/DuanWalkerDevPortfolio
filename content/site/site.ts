@@ -18,6 +18,7 @@ export interface SiteContent {
   githubUrl: string;
   githubHandle: string;
   linkedinUrl: string;
+  stackoverflowUrl: string;
   resumePath: string;
   avatar: { src: string; alt: string };
   /** Sections linked from the top bar, in page order. */
@@ -50,6 +51,7 @@ export const site: SiteContent = {
   githubUrl: "https://github.com/duanwalker",
   githubHandle: "duanwalker",
   linkedinUrl: "https://www.linkedin.com/in/duanwalkerthecpututor/",
+  stackoverflowUrl: "https://stackoverflow.com/users/4376131/duan-walker",
   resumePath: "/resume/DuanWalkerResume.pdf",
   avatar: { src: "/images/avatar.jpg", alt: "Cartoon portrait of Duan Walker" },
   nav: [

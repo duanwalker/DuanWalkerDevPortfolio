@@ -1,6 +1,6 @@
 import { AutoLink, NewTabLink } from "@/components/new-tab-link";
 import { site } from "@/content/site/site";
-import { DocumentIcon, GitHubIcon, LinkedInIcon, MailIcon } from "./icons";
+import { DocumentIcon, GitHubIcon, LinkedInIcon, MailIcon, StackOverflowIcon } from "./icons";
 import { Section, SectionHeading } from "./section";
 import { FOCUS_ON_DARK, GUTTER, OUTLINE_TO_PULSE } from "./styles";
 
@@ -13,6 +13,7 @@ export function Contact() {
     { href: `mailto:${site.email}`, label: site.email, icon: <MailIcon /> },
     { href: site.githubUrl, label: `GitHub · ${site.githubHandle}`, icon: <GitHubIcon /> },
     { href: site.linkedinUrl, label: "LinkedIn", icon: <LinkedInIcon /> },
+    { href: site.stackoverflowUrl, label: "Stack Overflow", icon: <StackOverflowIcon /> },
   ];
 
   return (
