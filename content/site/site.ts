@@ -93,7 +93,7 @@ export const site: SiteContent = {
   },
   contact: {
     heading: "Let’s talk about AI on Azure.",
-    text: "Open to Cloud Solution Architect (AI) conversations.",
+    text: "Open to roles across cloud, AI, and integration architecture, from solution design to consulting.",
   },
   copyright: "© 2026 Duan Walker",
 };
